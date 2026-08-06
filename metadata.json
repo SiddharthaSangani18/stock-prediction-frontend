@@ -1,0 +1,6 @@
+{
+  "name": "AI Stock Predictor",
+  "description": "Modern dark fintech dashboard for AI-powered stock price predictions with LSTM models, real-time analytics, and glassmorphism UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
